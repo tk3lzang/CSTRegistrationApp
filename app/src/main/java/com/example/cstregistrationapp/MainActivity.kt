@@ -1,4 +1,4 @@
-package com.example.cstregistrationapp // 👈 Ensure this matches your package name
+package com.example.cstregistrationapp
 
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
